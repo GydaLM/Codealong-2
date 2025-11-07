@@ -1,0 +1,9 @@
+Lag et objekt array som heter handlekurv. Legg til 10 varer, de skal ha et navn på produktet, 
+en pris og en mengde (hvor mange du skal kjøpe).
+Kalkuler totalprisen på varene i handlekurven.
+
+Bonus:
+Legg til funksjonalitet for å fjerne ting fra handlekurven.
+Legg til funksjonalitet for å legge til ting i handlekurven.
+
+Bytt ut for løkken med for of løkke
